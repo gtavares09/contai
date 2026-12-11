@@ -3,6 +3,7 @@ import type { CollectionName, Store, StoreEntry } from './store';
 import { FinanceStateService } from './finance-state.service';
 import { DEFAULT_CATEGORIES, DEFAULT_GOALS } from './defaults';
 import type { BackupFile } from './backup';
+import { monthOf, todayISO } from '../dates';
 
 /** Store falso: avisa na hora, mas as escritas nunca "confirmam" (como o Firestore sem internet). */
 class OfflineStore implements Store {
@@ -487,17 +488,19 @@ describe('FinanceStateService', () => {
   it('"Repetir todo mês" cria o fixo e conta o lançamento de hoje como o do mês', () => {
     const { state, store } = setup();
     emitAll(store);
+    const hoje = todayISO();
+    const mes = monthOf(hoje);
     const id = state.saveExpenseAsRecurring({
       description: 'Netflix',
       amount: 5590,
-      date: '2026-11-03',
+      date: hoje,
       categoryId: 'cat-lazer',
       method: 'pix',
       installments: 1,
     });
     TestBed.tick();
     const r = state.recurring()[0];
-    expect(r).toMatchObject({ day: 3, startMonth: '2026-11', lastMonth: '2026-11' });
+    expect(r).toMatchObject({ day: parseInt(hoje.slice(8, 10), 10), startMonth: mes, lastMonth: mes });
     expect(
       state
         .expenses()
