@@ -6,11 +6,11 @@
 
 <p align="center">
   Controle financeiro pessoal, feito para o celular.<br>
-  <a href="https://tavares03.github.io/contai/"><strong>tavares03.github.io/contai</strong></a>
+  <a href="https://gtavares09.github.io/contai/"><strong>gtavares09.github.io/contai</strong></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Tavares03/contai/actions/workflows/deploy.yml"><img src="https://github.com/Tavares03/contai/actions/workflows/deploy.yml/badge.svg" alt="Publicação"></a>
+  <a href="https://github.com/gtavares09/contai/actions/workflows/deploy.yml"><img src="https://github.com/gtavares09/contai/actions/workflows/deploy.yml/badge.svg" alt="Publicação"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT-F7E08A" alt="Licença MIT"></a>
 </p>
 

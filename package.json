@@ -4,7 +4,7 @@
   "description": "Contaí: controle financeiro pessoal, feito para o celular.",
   "author": "Gabriel Tavares",
   "license": "MIT",
-  "homepage": "https://tavares03.github.io/contai/",
+  "homepage": "https://gtavares09.github.io/contai/",
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
